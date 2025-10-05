@@ -10,11 +10,5 @@
 //jelentik
 
 bool feladat3(float x) {
-    float y = powf(x, 2.0f)
-            + 2.0f * sqrtf(fabsf(x))
-            - 5.0f;
-
-    const float LOWER = 10.0f;
-    const float UPPER = 20.0f;
-    return (y >= LOWER) && (y <= UPPER);
+    return false;
 }

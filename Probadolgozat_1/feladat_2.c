@@ -10,13 +10,8 @@
 // az alábbi adatneveket használd: name, age, weight_kg, height_cm
 //
 
-char  name[64];
-int   age;
-float weight_kg;
-float height_cm;
+
 void feladat2() {
-    printf("Kerem a nevet, kort, testsulyt(kg) es magassagot(cm) egy sorban: ");
-    scanf("%s %d %f %f", name, &age, &weight_kg, &height_cm);
-    printf("Nev=%s, Kor=%d, Testsuly=%.2f kg, Magassag=%.2f cm\n",name, age, weight_kg, height_cm);
+
 }
 
