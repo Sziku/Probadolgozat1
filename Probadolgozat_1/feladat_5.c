@@ -15,6 +15,9 @@
 //      int  weekday(int ev, int honap, int nap);     // 0..6 (Hetfo..Vasarnap)
 //      void feladat5(int ev, int honap, int nap); // kiirja: Hetfo/Kedd/... + '\n'
 // - Kimeneti nevek pontosan: Hetfo, Kedd, Szerda, Csutortok, Pentek, Szombat, Vasarnap
+//Példa 2000. 1. 1. -> Szombat
+//Példa 1970. 1. 1. -> Csuturtok
+//Példa 2025. 10. 5. -> Vasarnap
 
 //segítség a zeller_h függvényhez
 /* Zeller-kongruencia (Gergely-naptar):
