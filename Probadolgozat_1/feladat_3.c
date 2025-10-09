@@ -8,7 +8,14 @@
 //Csak float értékeket használunk, a konstans számoknál is figyelj erre
 //segítség: abszolútérték :fabsf(), négyzetgyök: sqrtf, hatvány: powf itt az f-ek a float-ban adja vissza az értéket
 //jelentik
+// 4 -Igen
+// 0 -Nem
+// 5 - Nem
 
 bool feladat3(float x) {
     return false;
 }
+
+/*int main() {
+    return 0;
+}*/

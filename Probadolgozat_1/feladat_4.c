@@ -18,3 +18,7 @@
 void feladat4() {
 
 }
+
+/*int main() {
+    return 0;
+}*/

@@ -35,3 +35,7 @@ int weekday(int ev, int honap, int nap) {
 void feladat5(int ev, int honap, int nap) {
 
 }
+
+/*int main() {
+    return 0;
+}*/
